@@ -34140,8 +34140,9 @@ html[data-cj-mobile="on"][data-cj-isolated="on"] body#phpbb #fa_toolbar #fa_righ
 }
 
 
-     /* RÉPERTOIRE TEAM INTÉGRATION — VOLONTAIRES V1 */
 
+
+/* CJ — Répertoire des volontaires */
 .cj-ti-volontaire-v1,
 .cj-ti-volontaire-v1 * {
   box-sizing: border-box;
@@ -34149,32 +34150,98 @@ html[data-cj-mobile="on"][data-cj-isolated="on"] body#phpbb #fa_toolbar #fa_righ
 
 .cj-ti-volontaire-v1 {
   width: 100%;
-  min-width: 0;
-  margin: 18px 0;
+  max-width: 600px;
+  margin: 16px auto;
+  padding: 16px;
+  border-radius: 10px;
+  background: var(--neutral, #eeebe7);
   color: var(--textColor, #29282c);
   font-family: inherit;
 }
 
 .cj-ti-volontaire-v1 .cj-ti-volontaire-v1__entete {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 4px 16px;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
 
 .cj-ti-volontaire-v1 .cj-ti-volontaire-v1__pseudo {
   min-width: 0;
-  color: var(--textColorAccent, #a94f7b);
   font-family: "Cedarville Cursive", cursive;
-  font-size: 24px;
+  font-size: 25px;
   font-weight: 400;
   font-style: normal;
-  line-height: 1.4;
-  text-transform: none;
-  letter-spacing: 0;
+  line-height: 1.5;
+  color: var(--textColorAccent, #a94f7b);
+  overflow-wrap: anywhere;
+  transform: none;
+}
+
+.cj-ti-volontaire-v1 .cj-ti-volontaire-v1__discord {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  font-size: 12px;
+  line-height: 1.5;
   overflow-wrap: anywhere;
 }
 
+.cj-ti-volontaire-v1 .cj-ti-volontaire-v1__discord i {
+  flex-shrink: 0;
+  font-size: 17px;
+  color: var(--one, #8b83bd);
+}
 
+.cj-ti-volontaire-v1 .cj-ti-volontaire-v1__contenu {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.cj-ti-volontaire-v1 .cj-ti-volontaire-v1__image {
+  display: block;
+  flex: 0 0 100px;
+  width: 100px;
+  height: 100px;
+  max-width: 100px;
+  max-height: 100px;
+  margin: 0;
+  border: 0;
+  border-radius: 7px;
+  object-fit: contain;
+}
+
+.cj-ti-volontaire-v1 .cj-ti-volontaire-v1__description {
+  flex: 1;
+  min-width: 0;
+  height: 100px;
+  margin: 0;
+  padding: 0 8px 0 0;
+  overflow-y: auto;
+  overflow-wrap: anywhere;
+  overscroll-behavior: contain;
+  font-size: 13px;
+  line-height: 1.6;
+  text-align: left;
+  scrollbar-width: thin;
+  scrollbar-color: var(--one, #8b83bd) transparent;
+}
+
+.cj-ti-volontaire-v1 .cj-ti-volontaire-v1__description::-webkit-scrollbar {
+  width: 5px;
+}
+
+.cj-ti-volontaire-v1 .cj-ti-volontaire-v1__description::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.cj-ti-volontaire-v1 .cj-ti-volontaire-v1__description::-webkit-scrollbar-thumb {
+  background: var(--one, #8b83bd);
+  border-radius: 20px;
+}
+
+   
