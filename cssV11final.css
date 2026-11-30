@@ -34140,3 +34140,41 @@ html[data-cj-mobile="on"][data-cj-isolated="on"] body#phpbb #fa_toolbar #fa_righ
 }
 
 
+     /* RÉPERTOIRE TEAM INTÉGRATION — VOLONTAIRES V1 */
+
+.cj-ti-volontaire-v1,
+.cj-ti-volontaire-v1 * {
+  box-sizing: border-box;
+}
+
+.cj-ti-volontaire-v1 {
+  width: 100%;
+  min-width: 0;
+  margin: 18px 0;
+  color: var(--textColor, #29282c);
+  font-family: inherit;
+}
+
+.cj-ti-volontaire-v1 .cj-ti-volontaire-v1__entete {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin-bottom: 10px;
+}
+
+.cj-ti-volontaire-v1 .cj-ti-volontaire-v1__pseudo {
+  min-width: 0;
+  color: var(--textColorAccent, #a94f7b);
+  font-family: "Cedarville Cursive", cursive;
+  font-size: 24px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.4;
+  text-transform: none;
+  letter-spacing: 0;
+  overflow-wrap: anywhere;
+}
+
+
