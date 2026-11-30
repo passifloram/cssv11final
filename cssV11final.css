@@ -34244,4 +34244,10 @@ html[data-cj-mobile="on"][data-cj-isolated="on"] body#phpbb #fa_toolbar #fa_righ
   border-radius: 20px;
 }
 
-   
+   .cj-ti-volontaire-v1 .cj-ti-volontaire-v1__discord {
+  font-size: 13px;
+}
+
+.cj-ti-volontaire-v1 .cj-ti-volontaire-v1__description {
+  font-size: 14px;
+}
