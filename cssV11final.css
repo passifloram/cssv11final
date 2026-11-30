@@ -34251,3 +34251,11 @@ html[data-cj-mobile="on"][data-cj-isolated="on"] body#phpbb #fa_toolbar #fa_righ
 .cj-ti-volontaire-v1 .cj-ti-volontaire-v1__description {
   font-size: 14px;
 }
+
+
+.cj-ti-volontaire-v1 .cj-ti-volontaire-v1__image {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  object-position: center;
+}
