@@ -34072,3 +34072,71 @@ html[data-cj-mobile="on"][data-cj-isolated="on"] body#phpbb #fa_toolbar #fa_righ
   transform: none;
 }
 
+
+:is(.post_row .cj-post-profile, #wombat.cj-profile .cj-profile__header) .cj-ti-badge[hidden] {
+  display: none !important;
+}
+
+:is(.post_row .cj-post-profile, #wombat.cj-profile .cj-profile__header) .cj-ti-badge {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  margin: 8px 0 10px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  color: var(--textColor, inherit);
+  text-align: center;
+  font-family: inherit;
+  line-height: 1.4;
+  transform: none;
+}
+
+:is(.post_row, #wombat.cj-profile) .cj-ti-badge > .cj-ti-badge__greeting {
+  display: block;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Cedarville Cursive', cursive;
+  font-size: 13px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.65;
+  letter-spacing: 0;
+  text-transform: none;
+  overflow-wrap: break-word;
+  transform: none;
+}
+
+:is(.post_row, #wombat.cj-profile) .cj-ti-badge > .cj-ti-badge__title {
+  display: block;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: inherit;
+  color: var(--textColorAccent, var(--two, var(--cjp-second, inherit)));
+  font-size: 9px;
+  font-weight: 600;
+  font-style: normal;
+  line-height: 1.5;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  transform: none;
+}
+
+/* Profil complet et popup */
+#wombat.cj-profile .cj-profile__header .cj-ti-badge--profile {
+  align-items: flex-start;
+  width: auto;
+  margin: 5px 0 0;
+  text-align: left;
+}
+
+
