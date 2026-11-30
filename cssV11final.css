@@ -21585,6 +21585,14 @@ html[data-forum-layout="columns"][data-color-scheme="dark"] #f1 {
   --forum-filler-image: url("https://i.postimg.cc/8zscrBwZ/LONDON24.png");
 }
 
+html[data-forum-layout="columns"] #f93 {
+  --forum-filler-image: url("https://i.postimg.cc/3xFMwq0F/LONDON37.png");
+}
+
+html[data-forum-layout="columns"][data-color-scheme="dark"] #f93 {
+  --forum-filler-image: url("https://i.postimg.cc/ZYGXxmrg/LONDON42.png");
+}
+
 html[data-forum-layout="columns"] .category .forum_details.forum_subforums #subforum a, html[data-forum-layout="columns"] .category .forum_details.forum_subforums #subforum a.gensmall, html[data-forum-layout="columns"] .category .forum_details.forum_subforums #subforum a:nth-child(2n) {
   color: var(--contrastLight) !important;
   outline: 0 !important;
